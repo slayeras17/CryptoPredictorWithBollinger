@@ -1,0 +1,62 @@
+[
+  {
+    "TimestampUtc": "2025-07-26T16:05:23.4122852Z",
+    "Symbol": "bitcoin",
+    "ActualPrice": 118162.01,
+    "PredictedPrice": 117062.516,
+    "PercentChange": -0.93049556016922,
+    "DayAfterTomorrowPrice": 117091.37,
+    "DayAfterTomorrowPercentChange": 0.02464628405869007,
+    "Volatility": 34.4140625,
+    "RiskAdjustedReturn": 0.044269900768995285,
+    "Action": "HOLD",
+    "PortfolioValue": 1000,
+    "RMSE": 807.5202026367188,
+    "R2": 0.9750816226005554
+  },
+  {
+    "TimestampUtc": "2025-07-26T16:05:26.7620962Z",
+    "Symbol": "ethereum",
+    "ActualPrice": 3735.8328,
+    "PredictedPrice": 3738.1128,
+    "PercentChange": 0.06103135645389557,
+    "DayAfterTomorrowPrice": 3738.1128,
+    "DayAfterTomorrowPercentChange": 0,
+    "Volatility": 2.670166015625,
+    "RiskAdjustedReturn": 0.09855172038078308,
+    "Action": "HOLD",
+    "PortfolioValue": 1000,
+    "RMSE": 44.556175231933594,
+    "R2": 0.99202561378479
+  },
+  {
+    "TimestampUtc": "2025-07-26T16:05:30.1317863Z",
+    "Symbol": "cardano",
+    "ActualPrice": 0.833797,
+    "PredictedPrice": 0.83260846,
+    "PercentChange": -0.14254269003868103,
+    "DayAfterTomorrowPrice": 0.8275827,
+    "DayAfterTomorrowPercentChange": -0.6036143898963928,
+    "Volatility": 0.005441725254058838,
+    "RiskAdjustedReturn": 0.0638699010014534,
+    "Action": "HOLD",
+    "PortfolioValue": 1000,
+    "RMSE": 0.015620069578289986,
+    "R2": 0.9822876453399658
+  },
+  {
+    "TimestampUtc": "2025-07-26T16:05:33.4910436Z",
+    "Symbol": "solana",
+    "ActualPrice": 187.31265,
+    "PredictedPrice": 187.38744,
+    "PercentChange": 0.03992433100938797,
+    "DayAfterTomorrowPrice": 185.76436,
+    "DayAfterTomorrowPercentChange": -0.8661612868309021,
+    "Volatility": 0.321563720703125,
+    "RiskAdjustedReturn": 0.056535061448812485,
+    "Action": "HOLD",
+    "PortfolioValue": 1000,
+    "RMSE": 2.8551454544067383,
+    "R2": 0.9697632789611816
+  }
+]
